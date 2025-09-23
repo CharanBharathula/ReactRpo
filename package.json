@@ -1,0 +1,28 @@
+{
+  "name": "react-workspace",
+  "version": "1.0.0",
+  "description": "Its basic first react app in the tutorial",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CharanBharathula/ReactRpo.git"
+  },
+  "author": "charan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CharanBharathula/ReactRpo/issues"
+  },
+  "homepage": "https://github.com/CharanBharathula/ReactRpo#readme",
+  "devDependencies": {
+    "@babel/preset-react": "^7.27.1",
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
